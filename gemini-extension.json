@@ -1,0 +1,11 @@
+{
+  "name": "boxstat",
+  "version": "0.3.1",
+  "description": "Work with your BoxStat club's schedule, teams, registrations and payments. Changes are prepared for your approval in BoxStat.",
+  "mcpServers": {
+    "boxstat": {
+      "httpUrl": "https://boxstat.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
