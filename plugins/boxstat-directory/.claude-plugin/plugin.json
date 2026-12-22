@@ -1,0 +1,22 @@
+{
+  "name": "boxstat",
+  "version": "0.3.0",
+  "license": "MIT",
+  "privacyPolicy": "https://boxstat.app/privacy-policy",
+  "description": "Check team schedules, rosters, attendance and dues in BoxStat. Prepare tournament changes and manage club records with your existing permissions.",
+  "author": {
+    "name": "BoxStat",
+    "email": "hello@boxstat.app",
+    "url": "https://boxstat.app"
+  },
+  "homepage": "https://boxstat.app/connect-ai",
+  "keywords": [
+    "youth sports",
+    "club management",
+    "scheduling",
+    "registration",
+    "billing",
+    "tournaments",
+    "brackets"
+  ]
+}

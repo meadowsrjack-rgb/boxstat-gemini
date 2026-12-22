@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boxstat": {
+      "type": "http",
+      "url": "https://boxstat.app/mcp/teams"
+    }
+  }
+}
