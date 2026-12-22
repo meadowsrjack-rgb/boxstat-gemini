@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "boxstat": {
+      "type": "streamable-http",
+      "url": "https://boxstat.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://boxstat.app/api/plugin/oauth/authorize",
+            "tokenUrl": "https://boxstat.app/api/plugin/oauth/token",
+            "registrationUrl": "https://boxstat.app/api/plugin/oauth/register",
+            "resource": "https://boxstat.app/mcp",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["boxstat.read"]
+          }
+        }
+      }
+    }
+  }
+}

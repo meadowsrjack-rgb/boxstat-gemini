@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boxstat",
+  "version": "0.4.1",
+  "license": "MIT",
+  "description": "Read BoxStat records and use your connected admin dashboard after your approval, with explicit confirmation for financial changes.",
+  "author": {
+    "name": "BoxStat",
+    "email": "hello@boxstat.app",
+    "url": "https://boxstat.app"
+  },
+  "homepage": "https://boxstat.app/connect-ai",
+  "keywords": [
+    "basketball",
+    "club management",
+    "scheduling",
+    "billing",
+    "tournaments",
+    "brackets"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BoxStat",
+        "shortDescription": "Manage your basketball club",
+        "longDescription": "Review tournament changes in ChatGPT. Compare court times, rebalance a pool after a team withdraws and stage a private team import with payment exceptions. Direct coach updates and tournament changes need your approval. In chats without interactive cards, open the authenticated review in BoxStat. Work with your club's live records and authorized admin dashboard controls from ChatGPT. In BoxStat, open Organization > Connections and turn on ChatGPT dashboard access. Keep that tab open. Review each change before applying it. Charges, refunds, subscriptions and other money changes require explicit financial confirmation. Private login, payment details and file selection stay in BoxStat. Each connection uses one BoxStat account's existing organization permissions. A requested dashboard action is checked against the resulting records before it is reported complete.",
+        "developerName": "BoxStat",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://boxstat.app",
+        "supportURL": "https://boxstat.app/support",
+        "privacyPolicyURL": "https://boxstat.app/privacy-policy",
+        "termsOfServiceURL": "https://boxstat.app/terms",
+        "defaultPrompt": [
+          "Use BoxStat to review my club's enrollment and billing health.",
+          "Use my connected BoxStat dashboard to prepare a subscription change for my financial confirmation.",
+          "Use BoxStat to repair a tournament delay and show the court changes before notifying coaches."
+        ],
+        "brandColor": "#E3132C",
+        "composerIcon": "./assets/boxstat-logo.png",
+        "logo": "./assets/boxstat-logo.png"
+      }
+    }
+  }
+}

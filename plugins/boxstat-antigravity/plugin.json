@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "boxstat",
+  "displayName": "BoxStat",
+  "version": "1.0.0",
+  "description": "Check your youth sports club’s schedule, teams and registrations. Review tournament changes and follow up on outstanding dues in BoxStat.",
+  "logo": "assets/boxstat-logo.png",
+  "suggestedPrompts": [
+    "What practices and games are scheduled for my club this week?",
+    "Which teams in our next tournament still need a roster?",
+    "Summarize this month’s registrations and attendance."
+  ],
+  "author": { "name": "BoxStat", "url": "https://boxstat.app" },
+  "homepage": "https://boxstat.app/connect-ai?app=antigravity",
+  "repository": "https://github.com/meadowsrjack-rgb/boxstat-gemini",
+  "license": "MIT",
+  "keywords": ["youth sports", "team management", "scheduling", "tournaments", "registrations"]
+}

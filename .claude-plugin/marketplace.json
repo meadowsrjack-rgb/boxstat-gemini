@@ -1,0 +1,17 @@
+{
+  "name": "boxstat",
+  "owner": {
+    "name": "BoxStat",
+    "email": "hello@boxstat.app"
+  },
+  "plugins": [
+    {
+      "name": "boxstat",
+      "source": "./plugins/boxstat-claude",
+      "description": "Manage youth sports schedules, tournament reviews, registrations and family follow-up in BoxStat."
+    }
+  ],
+  "metadata": {
+    "description": "Connect your youth sports club to BoxStat and review schedules, registrations and dues."
+  }
+}

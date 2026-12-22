@@ -1,0 +1,14 @@
+{
+  "name": "boxstat",
+  "version": "0.2.1",
+  "license": "MIT",
+  "privacyPolicy": "https://boxstat.app/privacy-policy",
+  "description": "Run your youth sports club from Claude. Review tournament schedule repairs, withdrawals, team imports, registrations and dues. Money, enrollment and tournament changes require your approval.",
+  "author": {
+    "name": "BoxStat",
+    "email": "hello@boxstat.app",
+    "url": "https://boxstat.app"
+  },
+  "homepage": "https://boxstat.app/connect-ai",
+  "keywords": ["youth sports", "club management", "scheduling", "registration", "billing", "tournaments", "brackets"]
+}
