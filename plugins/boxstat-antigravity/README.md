@@ -4,7 +4,13 @@ Ask about your club’s schedule, rosters, tournament games, attendance and regi
 
 ## Connect
 
-Install the plugin from its folder with `agy plugin install ./plugins/boxstat-antigravity`. Open **Plugins → Installed → MCP Servers** or enter `/mcp` in the CLI. Choose the BoxStat server and select **Authenticate**. Sign in to BoxStat and check the club and permissions before connecting.
+Install from the public BoxStat repository.
+
+```sh
+agy plugin install https://github.com/meadowsrjack-rgb/boxstat-gemini/tree/main/plugins/boxstat-antigravity
+```
+
+Open **Plugins → Installed → MCP Servers** or enter `/mcp` in the CLI. Choose the BoxStat server and select **Authenticate**. Sign in to BoxStat and check the club and permissions before connecting.
 
 For manual setup, skip plugin installation. Choose **Add MCP Server → Custom**, enter `https://boxstat.app/mcp` and leave OAuth on **Automatic**. Use either the plugin or the manual connection to avoid duplicate tools.
 

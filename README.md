@@ -22,11 +22,10 @@ Start Gemini CLI and enter `/mcp auth boxstat`. If you already use the extension
 
 ## Antigravity
 
-Open the [Antigravity plugin](./plugins/boxstat-antigravity). To install from a local copy, run these commands in a terminal.
+Install [BoxStat for Antigravity](./plugins/boxstat-antigravity) with one command.
 
 ```sh
-git clone https://github.com/meadowsrjack-rgb/boxstat-gemini.git
-agy plugin install ./boxstat-gemini/plugins/boxstat-antigravity
+agy plugin install https://github.com/meadowsrjack-rgb/boxstat-gemini/tree/main/plugins/boxstat-antigravity
 ```
 
 In Antigravity, open **Plugins → Installed**. Choose BoxStat and sign in. For manual setup, use **MCP Servers → Add MCP Server → Custom** with automatic OAuth.
