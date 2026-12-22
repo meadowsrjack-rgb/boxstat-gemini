@@ -1,0 +1,17 @@
+{
+  "name": "boxstat",
+  "owner": {
+    "name": "BoxStat",
+    "email": "hello@boxstat.app"
+  },
+  "metadata": {
+    "description": "Connect a BoxStat sports club to Grok Build."
+  },
+  "plugins": [
+    {
+      "name": "boxstat",
+      "source": "plugins/boxstat-grok",
+      "description": "Check team schedules, review tournament changes and follow up on registrations and dues in your BoxStat club."
+    }
+  ]
+}
