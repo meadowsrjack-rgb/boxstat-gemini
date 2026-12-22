@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "boxstat",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "license": "MIT",
   "description": "Read BoxStat records and use your connected admin dashboard after your approval, with explicit confirmation for financial changes.",
   "author": {
