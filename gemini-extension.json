@@ -1,10 +1,11 @@
 {
   "name": "boxstat",
-  "version": "0.3.1",
-  "description": "Work with your BoxStat club's schedule, teams, registrations and payments. Changes are prepared for your approval in BoxStat.",
+  "version": "0.3.2",
+  "description": "Work with the schedule, teams and registrations your BoxStat account can access. Billing and enrollment changes require your approval.",
   "mcpServers": {
     "boxstat": {
-      "httpUrl": "https://boxstat.app/mcp"
+      "url": "https://boxstat.app/mcp",
+      "type": "http"
     }
   },
   "contextFileName": "GEMINI.md"
