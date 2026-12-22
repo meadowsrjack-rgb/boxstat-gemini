@@ -53,7 +53,13 @@ In ChatGPT, use the [ChatGPT setup guide](https://boxstat.app/connect-ai?app=cha
 
 ## Grok Build
 
-[Grok Build supports Claude Code marketplaces](https://docs.grok.com/build/features/skills-plugins-marketplaces). With the BoxStat marketplace configured in Claude Code, open the plugins view to check availability. For Grok on the web, use **New Connector → Custom** in [Connectors](https://grok.com/connectors).
+Install the [Grok Build plugin](./plugins/boxstat-grok) from the terminal.
+
+```sh
+grok plugin install 'meadowsrjack-rgb/boxstat-gemini#plugins/boxstat-grok'
+```
+
+Review the source and confirm the install. Use `grok inspect` to check the server and `/mcps` to authenticate. For Grok on the web, use **New Connector → Custom** in [Connectors](https://grok.com/connectors).
 
 ## Connect your club
 

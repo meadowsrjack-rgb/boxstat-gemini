@@ -1,0 +1,12 @@
+{
+  "name": "boxstat",
+  "version": "1.0.0",
+  "description": "Check team schedules, review tournament changes and follow up on registrations and dues in your BoxStat club.",
+  "author": { "name": "BoxStat", "email": "hello@boxstat.app" },
+  "homepage": "https://boxstat.app/connect-ai?app=grok",
+  "repository": "https://github.com/meadowsrjack-rgb/boxstat-gemini",
+  "license": "MIT",
+  "keywords": ["youth sports", "schedules", "tournaments", "registrations", "club management"],
+  "logo": "assets/boxstat.png",
+  "mcpServers": "./mcp.json"
+}

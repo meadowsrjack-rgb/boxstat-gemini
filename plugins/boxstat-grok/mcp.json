@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "boxstat": { "url": "https://boxstat.app/mcp" }
+  }
+}
