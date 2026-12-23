@@ -51,7 +51,7 @@ Use a `boxstat_prepare_*` tool only for a change the person asked for. Resolve t
 - If the card cannot be shown (for example in Claude Code), give the BoxStat review link the tool returned. The person approves in BoxStat.
 - After the person applies or reviews a change, call `boxstat_action_status` with that `action_id` and report what the saved state says. Never repeat a change whose result is uncertain: check the record first.
 
-For a workflow no direct tool covers, the administrator can open **Organization → Connections** in a signed-in BoxStat tab and turn on **AI dashboard access**. Then read the open dashboard with `boxstat_dashboard`, prepare an exact plan with `boxstat_prepare_dashboard_action`, and show it with `boxstat_review_dashboard_action`. Read the dashboard again after every navigation or submission. "Queued", "delivered" and "requested" are stages, not proof that anything was saved, sent or paid.
+If no direct tool covers a workflow and the connection offers dashboard tools, ask the administrator to open **Account settings → AI assistants** in BoxStat and turn on **AI dashboard access**. Ask them to open the page they want to share in the same tab. Account settings stay private. Wait for the connection, then read the open dashboard with `boxstat_dashboard`, prepare an exact plan with `boxstat_prepare_dashboard_action`, and show it with `boxstat_review_dashboard_action`. Read the dashboard again after every navigation or submission. "Queued", "delivered" and "requested" are stages, not proof that anything was saved, sent or paid.
 
 ## Run a tournament
 
@@ -77,4 +77,4 @@ Refunds, charges and payouts; bank, payout and payment-account changes; password
 
 ## Managing the connection
 
-A person manages or disconnects their own connection in BoxStat under **Organization → Connections → Manage connections** (`https://boxstat.app/connections/ai`). After a disconnect, an expired sign-in or a permission change, stop and let Claude offer the sign-in again.
+A person can review or disconnect their own connection in [BoxStat Connections](https://boxstat.app/connections/ai). After a disconnect, an expired sign-in or a permission change, stop and let Claude offer the sign-in again.

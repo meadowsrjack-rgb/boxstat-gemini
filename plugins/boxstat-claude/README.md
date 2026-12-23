@@ -1,6 +1,8 @@
-# BoxStat for Claude
+# BoxStat for Claude Code
 
-Run your youth sports club from Claude. This plugin pairs the BoxStat connector with skills for the jobs club administrators do most.
+Use this plugin in Claude Code to check schedules, follow up on registrations and prepare tournament changes with your club permissions.
+
+The [hosted Claude connector](https://boxstat.app/connect-ai?app=claude) gives adult club management staff read-only access to club context, teams, rosters and upcoming events. The workflows below are for Claude Code.
 
 ## What you get
 
@@ -17,17 +19,17 @@ Try “Court 2 is 25 minutes behind at Winter Classic. Show me a repair and draf
 
 ## Connecting
 
-[Add BoxStat to Claude](https://boxstat.app/connect-ai?app=claude). The guide opens a prefilled connector. If an organization owns your Claude workspace, its owner adds the connector once. Everyone signs in separately.
+Install the plugin once. It includes the BoxStat server. For a manual connection instead, run `claude mcp add --transport http --scope user boxstat https://boxstat.app/mcp`.
 
-In Claude Code, run `claude mcp add --transport http --scope user boxstat https://boxstat.app/mcp` once. Then enter `/mcp`, choose BoxStat and finish signing in on the same computer.
+Enter `/mcp`, choose BoxStat and sign in on the same computer. Check the club and choose read-only access or grant the permissions you need to make changes. Each connection belongs to one BoxStat account in one club.
 
-The plugin adds the BoxStat connector (`https://boxstat.app/mcp`). The first time Claude uses it, you sign in to BoxStat and choose what Claude may do: read only, or read, prepare and apply routine changes. Each connection belongs to one BoxStat account in one club.
+For optional dashboard access, open **Account settings → AI assistants** in BoxStat. Turn on **AI dashboard access** and open the page you want to share in the same tab. Account settings stay private.
 
 - Changes to money, billing, enrollment and subscriptions always wait for you to press **Apply** on a review card. Claude cannot approve them.
 - Emails, phone numbers, birthdays and health notes are masked before they leave BoxStat.
 - Refunds, charges, payouts, passwords and bank details are never available through Claude.
 
-Disconnect at any time in BoxStat under **Organization → Connections → Manage connections**, or by removing the connector in Claude.
+Disconnect at any time in [BoxStat Connections](https://boxstat.app/connections/ai).
 
 ## Try
 
